@@ -1,0 +1,24 @@
+{
+  "title": "Enma Modules",
+  "description": "Official media modules for Enma",
+  "widgets": [
+    {
+      "id": "enma.tmdb",
+      "title": "Enma TMDB",
+      "version": "1.0.0",
+      "requiredVersion": "0.0.1",
+      "description": "TMDB charts, trending, categories, networks, companies, lists, and popular people",
+      "author": "Enma",
+      "url": "https://raw.githubusercontent.com/yashmodi6/enma-assets/main/enma-tmdb.js"
+    },
+    {
+      "id": "enma.anime",
+      "title": "Enma Anime",
+      "version": "1.0.0",
+      "requiredVersion": "0.0.1",
+      "description": "Anime daily schedule, recent highlights, rankings, yearly releases, and formats",
+      "author": "Enma",
+      "url": "https://raw.githubusercontent.com/yashmodi6/enma-assets/main/enma-anime.js"
+    }
+  ]
+}
